@@ -3,9 +3,17 @@
 A full-stack smart mirror web application built with React, Vite, Node.js, and Firebase.  
 The project simulates a digital smart mirror interface that displays useful real-time information such as weather data, authentication-based features, and personalized dashboard functionality.
 
-## Demo
+## Preview
 
-[![Smart Mirror Demo](./assets/black-mirror-final.png)](https://youtu.be/9iigDJJDgh0)
+<img src="./assets/black-mirror-final.png" width="800"/>
+
+---
+
+## Demo Video
+
+Watch the full demo here:
+
+https://youtu.be/9iigDJJDgh0
 
 ## Features
 
